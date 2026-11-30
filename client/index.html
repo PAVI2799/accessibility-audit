@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Task 03 - Accessible Layout</title>
   <style>
     body { font-family: Arial, sans-serif; margin: 0; display: flex; flex-direction: column; min-height: 100vh; }
@@ -22,7 +23,8 @@
 
   <header>
     <h1>Rabtech Academy - Accessible Layout</h1>
-    <nav aria-label="Main navigation">
+    <nav aria-label="Main navigation"> 
+      <button id="theme-toggle" onclick="document.documentElement.setAttribute('data-theme', document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark')">🌙 Toggle Dark / Light</button>
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#courses">Courses</a></li>
@@ -43,6 +45,12 @@
     </aside>
 
     <main id="main-content">
+      <section class="dashboard-grid" aria-label="Dashboard">
+  <article class="dashboard-card"><h3>📊 Total Users</h3><p>12,450</p></article>
+  <article class="dashboard-card"><h3>💰 Revenue</h3><p>₹4.2 Lakhs</p></article>
+  <article class="dashboard-card"><h3>📦 Orders</h3><p>1,284</p></article>
+  <article class="dashboard-card"><h3>⭐ Rating</h3><p>4.8 / 5</p></article>
+</section>
       <section id="home">
         <h2>Welcome</h2>
         <article>
