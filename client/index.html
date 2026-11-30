@@ -45,7 +45,9 @@
     </aside>
 
     <main id="main-content">
-      <section class="dashboard-grid" aria-label="Dashboard">
+      <input id="searchInput" type="search" placeholder="Search products... 🔍" style="width:100%;padding:12px;border-radius:12px;margin-bottom:16px;">
+      <div id="errorBanner" style="display:none;background:#fee2e2;color:#991b1b;padding:12px;border-radius:12px;margin-bottom:16px;"></div>
+      <section id="dashboard-grid" class="dashboard-grid" aria-label="Dashboard">
   <article class="dashboard-card"><h3>📊 Total Users</h3><p>12,450</p></article>
   <article class="dashboard-card"><h3>💰 Revenue</h3><p>₹4.2 Lakhs</p></article>
   <article class="dashboard-card"><h3>📦 Orders</h3><p>1,284</p></article>
@@ -108,5 +110,6 @@
   <footer>
     <p>&copy; 2026 Rabtech Academy</p>
   </footer>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
